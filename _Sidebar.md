@@ -1,12 +1,12 @@
-- [首页](https://github.com/985ch/egg-sachikawa/wiki)
-- 基础知识
-  - 开发前准备
-  - 项目结构
-  - 接口文件
+- [首页](/985ch/egg-sachikawa/wiki)
+- 开始使用
+  - [创建项目](/985ch/egg-sachikawa/wiki/创建项目)
+  - [项目结构](/985ch/egg-sachikawa/wiki/项目结构)
+  - [接口文件](/985ch/egg-sachikawa/wiki/接口文件)
   - 数据库
   - 工具包
   - errCode
-- 进阶知识
+- 进阶功能
   - Redis
   - 缓存
   - 分布式锁
