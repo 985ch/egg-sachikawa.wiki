@@ -1,19 +1,20 @@
 - [首页](/985ch/egg-sachikawa/wiki)
-- 开始使用
+- 框架入门
   - [创建项目](/985ch/egg-sachikawa/wiki/创建项目)
   - [项目结构](/985ch/egg-sachikawa/wiki/项目结构)
+  - [路由工厂](/985ch/egg-sachikawa/wiki/路由工厂)
   - [接口文件](/985ch/egg-sachikawa/wiki/接口文件)
-  - 数据库
-  - 工具包
-  - errCode
+  - [数据库](/985ch/egg-sachikawa/wiki/数据库)
+  - [Redis](/985ch/egg-sachikawa/wiki/Redis)
+  - [工具包](/985ch/egg-sachikawa/wiki/工具包)
+  - [错误代码](/985ch/egg-sachikawa/wiki/错误代码)
 - 进阶功能
-  - Redis
-  - 缓存
-  - 分布式锁
-  - 远程调用
-  - 自定义中间件
-- 最佳实践
-  - 配置管理
-  - 自定义错误
-  - eslint
-  - docker打包
+  - [缓存](/985ch/egg-sachikawa/wiki/缓存)
+  - [分布式锁](/985ch/egg-sachikawa/wiki/分布式锁)
+  - [远程调用](/985ch/egg-sachikawa/wiki/远程调用)
+  - [自定义中间件](/985ch/egg-sachikawa/wiki/自定义中间件)
+- 应用实践
+  - [配置管理](/985ch/egg-sachikawa/wiki/配置管理)
+  - [自定义错误](/985ch/egg-sachikawa/wiki/自定义错误)
+  - [eslint](/985ch/egg-sachikawa/wiki/eslint)
+  - [docker](/985ch/egg-sachikawa/wiki/docker)
