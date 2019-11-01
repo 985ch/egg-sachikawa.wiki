@@ -12,8 +12,8 @@
   - [缓存](/985ch/egg-sachikawa/wiki/缓存)
   - [分布式锁](/985ch/egg-sachikawa/wiki/分布式锁)
   - [远程调用](/985ch/egg-sachikawa/wiki/远程调用)
+  - [自定义错误](/985ch/egg-sachikawa/wiki/自定义错误)
 - 应用实践
   - [配置管理](/985ch/egg-sachikawa/wiki/配置管理)
-  - [自定义错误](/985ch/egg-sachikawa/wiki/自定义错误)
   - [eslint](/985ch/egg-sachikawa/wiki/eslint)
   - [docker](/985ch/egg-sachikawa/wiki/docker)
