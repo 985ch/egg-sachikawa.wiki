@@ -17,4 +17,3 @@
   - [配置管理](/985ch/egg-sachikawa/wiki/配置管理)
   - [eslint](/985ch/egg-sachikawa/wiki/eslint)
   - [docker](/985ch/egg-sachikawa/wiki/docker)
-  - [hash和内容压缩](/985ch/egg-sachikawa/wiki/hash和内容压缩)
